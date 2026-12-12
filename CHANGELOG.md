@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.33
+
+### Fixed
+- Selective file rollback no longer reports success when the index reset fails: `git reset HEAD --` and `git rm --cached` failures now surface as `Selective rollback failed` instead of being swallowed (#106).
+- A failing `git ls-tree` no longer counts as "file absent in snapshot"; a repository error cannot delete the working file any more (#106).
+- Queue, temp-index and orphan-index cleanup failures are logged at debug instead of disappearing; the fire-and-forget `loadFromRefs`/`cleanupOrphanedIndices`/`pruneSnapshots` calls use a logging `bestEffort` helper (#106).
+
+### Tests
+- Added `test/rollback-errors-106.test.mjs`: partial rollback surfaces, `ls-tree` failure keeps the file, queue survives a rejected operation.
+
 ## 0.1.32
 
 ### Quality & Tooling
