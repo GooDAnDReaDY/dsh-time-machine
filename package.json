@@ -1,6 +1,6 @@
 {
   "name": "@goodandready/dsh-time-machine",
-  "version": "0.1.33",
+  "version": "0.1.36",
   "description": "DSH plugin for smart checkpoints, workspace safety guards, and instant rollback",
   "type": "module",
   "main": "lib/index.js",
@@ -55,9 +55,9 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
-    "@deepseek-ai/dsh-host-webserver": "^0.1.7-rc.2 || ^0.2.0-rc.1",
-    "@deepseek-ai/dsh-settings": "^0.1.7-rc.2 || ^0.2.0-rc.1",
-    "@deepseek-ai/dsh-tools": "^0.1.7-rc.2 || ^0.2.0-rc.1",
+    "@deepseek-ai/dsh-host-webserver": "^0.1.7-rc.2 || ^0.2.0-rc.1 || >=0.3.0-alpha.1 <0.4.0-0",
+    "@deepseek-ai/dsh-settings": "^0.1.7-rc.2 || ^0.2.0-rc.1 || >=0.3.0-alpha.1 <0.4.0-0",
+    "@deepseek-ai/dsh-tools": "^0.1.7-rc.2 || ^0.2.0-rc.1 || >=0.3.0-alpha.1 <0.4.0-0",
     "@deepseek-ai/schemastery": "^3.18.4"
   },
   "publishConfig": {
@@ -70,5 +70,8 @@
   "overrides": {
     "zod": "^4.6.6",
     "fast-uri": "^3.1.9"
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
   }
 }
