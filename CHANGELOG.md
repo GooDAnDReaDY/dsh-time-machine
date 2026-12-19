@@ -1,3 +1,8 @@
+## 0.1.37 (2026-12-19)
+
+- DSH 0.3 Desktop (#111): one-click updater honors the admitted owner Peer from the DSH 0.3 WebServer for shell-forwarded requests without Origin/Referer/Sec-Fetch-Site; legacy loopback/LAN/token checks remain.
+- Tests: added Desktop peer cases.
+
 ## 0.1.36 (2026-12-14)
 
 - Fix (compat): peer-диапазоны `dsh-host-webserver`, `dsh-settings`, `dsh-tools` получили явный arm `>=0.3.0-alpha.1 <0.4.0-0`; `engines.dsh` уже покрывал 0.3.
