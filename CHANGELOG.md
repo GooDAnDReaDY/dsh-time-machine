@@ -1,3 +1,9 @@
+## 0.1.38 (2026-12-24)
+
+### Added
+- Vendored internal dsh-plugin-kit 0.2.0 into lib/kit/ (no runtime package dependency).
+- Standard files and scripts/dsh-plugin-check.mjs; npm run check:self.
+
 ## 0.1.37 (2026-12-19)
 
 - DSH 0.3 Desktop (#111): one-click updater honors the admitted owner Peer from the DSH 0.3 WebServer for shell-forwarded requests without Origin/Referer/Sec-Fetch-Site; legacy loopback/LAN/token checks remain.
